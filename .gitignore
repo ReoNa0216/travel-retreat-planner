@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+scratch/
+data/
+*.pdf
+*.png
+*.jpg
+*.jpeg
